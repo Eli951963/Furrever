@@ -1,10 +1,147 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-<meta charset="utf-8">
-<title>Documento sin título</title>
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apoya | Furrever</title>
+  <meta name="description" content="Si no puedes adoptar, hay otras formas de ayudar: donaciones, voluntariado y hogar temporal.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Fredoka:wght@500;600&family=Pacifico&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
 <body>
+
+  <div class="barra barra--arriba"></div>
+
+  <header class="encabezado">
+    <a href="../index.html" class="logo">
+      <img src="../images/logo-furrever.png" alt="Furrever">
+    </a>
+
+    <nav class="menu" id="menu" aria-label="Navegación principal">
+      <a href="../index.html">Inicio</a>
+      <a href="conocenos.html">Conócenos</a>
+      <a href="adopta.html">Adopta</a>
+      <a href="como-adoptar.html">Cómo adoptar</a>
+      <a href="apoya.html" aria-current="page">Apoya</a>
+      <a href="recursos.html">Recursos</a>
+    </nav>
+
+    <button class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="pagina">
+
+    <!-- Introducción -->
+    <section>
+      <h1 class="titulo-pagina">Apoya</h1>
+      <p class="texto">
+        Si no puedes adoptar ahora, todavía puedes cambiarle la vida a un animal rescatado.
+        Elige la forma de ayudar que mejor se adapte a tu tiempo y a tu bolsillo.
+      </p>
+    </section>
+
+    <!-- Tres formas de ayudar -->
+    <section class="formas" aria-label="Formas de ayudar">
+      <article class="forma" id="donaciones">
+        <h2 class="subtitulo">Donaciones</h2>
+        <p class="texto">Aporta con dinero o con lo que los animales necesitan: croquetas, cobijas, juguetes y medicinas.</p>
+        <a href="#como-donar" class="boton">Quiero donar</a>
+      </article>
+
+      <article class="forma" id="voluntariado">
+        <h2 class="subtitulo">Voluntariado</h2>
+        <p class="texto">Pasea perros, ayuda con la limpieza, toma fotos de las mascotas o comparte sus historias en redes.</p>
+        <a href="mailto:adopciones@furrever.com.mx?subject=Quiero ser voluntario" class="boton">Ser voluntario</a>
+      </article>
+
+      <article class="forma" id="hogar-temporal">
+        <h2 class="subtitulo">Hogar temporal</h2>
+        <p class="texto">Dale refugio a una mascota por unas semanas, mientras encuentra a su familia definitiva.</p>
+        <a href="mailto:adopciones@furrever.com.mx?subject=Quiero dar hogar temporal" class="boton">Ofrecer hogar</a>
+      </article>
+    </section>
+
+    <!-- Donaciones en especie -->
+    <section class="seccion" id="como-donar">
+      <h2 class="titulo-seccion">Tu ayuda se nota</h2>
+      <p class="texto">
+        Cada donación llega directo a las mascotas. Mira cómo la usan los rescatados.
+      </p>
+
+      <ul class="galeria">
+        <li>
+          <figure>
+            <img src="../images/apoya-ropa.jpg" alt="Perro rescatado con un suéter donado" loading="lazy">
+            <figcaption>Ropa y cobijas</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../images/apoya-juguetes.jpg" alt="Gato jugando con un juguete donado" loading="lazy">
+            <figcaption>Juguetes</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="../images/apoya-comida.jpg" alt="Cachorro comiendo croquetas donadas" loading="lazy">
+            <figcaption>Alimento</figcaption>
+          </figure>
+        </li>
+      </ul>
+
+      <ul class="necesidades" aria-label="Lo que más se necesita">
+        <li>Croquetas</li>
+        <li>Alimento húmedo</li>
+        <li>Cobijas</li>
+        <li>Juguetes</li>
+        <li>Arena para gatos</li>
+        <li>Collares y correas</li>
+        <li>Productos de limpieza</li>
+        <li>Medicinas</li>
+      </ul>
+    </section>
+
+    <!-- Llamado final -->
+    <section class="llamado">
+      <h2 class="titulo-seccion">¿Cómo te puedes sumar?</h2>
+      <p class="texto">
+        Escríbenos o llámanos y te decimos cómo entregar tu donación, los datos para depositar
+        o cuándo puedes visitarnos.
+      </p>
+      <a href="mailto:adopciones@furrever.com.mx?subject=Quiero apoyar a Furrever" class="boton">Escríbenos</a>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="pie__datos">
+      <h2 class="pie__nombre">Furrever</h2>
+      <ul class="pie__contacto">
+        <li><a href="tel:+522228263789">22 28 26 37 89</a></li>
+        <li><a href="mailto:adopciones@furrever.com.mx">adopciones@furrever.com.mx</a></li>
+        <li>Redes sociales: AdopcionesFurrever</li>
+        <li>Av. Camino Real a San Andrés Cholula 4002, Emiliano Zapata, 72810 San Andrés Cholula, Pue.</li>
+      </ul>
+    </div>
+    <div class="pie__legal">
+      <details>
+        <summary>Aviso de privacidad</summary>
+        <p>La página de adopciones “Furrever”, con domicilio en Av. Camino Real a San Andrés Cholula 4002, Emiliano Zapata, 72810 San Andrés Cholula, Pue. es responsable del uso y protección de sus datos personales. Únicamente se usarán sus datos si así lo proporciona. Los datos personales que recabamos de usted los utilizaremos para finalidades del servicio de adopción y seguimiento posterior a la adopción.</p>
+      </details>
+      <details>
+        <summary>Derechos de autor</summary>
+        <p>Todo el contenido alojado en la página web “Furrever”, incluyendo de manera enunciativa más no limitativa su diseño gráfico, código fuente, logotipos, marcas, avisos comerciales, textos, guías de cuidado animal, materiales educativos, fotografías propias y bases de datos, es propiedad exclusiva de “Furrever” o de sus titulares, y se encuentra protegido por la Ley Federal del Derecho de Autor, la Ley Federal de Protección a la Propiedad Industrial y los tratados internacionales aplicables. Queda estrictamente prohibida la reproducción total o parcial, distribución, comunicación pública, modificación o uso comercial de los materiales del sitio sin la autorización previa y por escrito del titular.</p>
+      </details>
+    </div>
+  </footer>
+
+  <div class="barra barra--abajo"></div>
+
+  <script src="../js/main.js"></script>
 </body>
 </html>
