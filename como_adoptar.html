@@ -1,10 +1,173 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>Documento sin título</title>
-</head>
+<body> 
+    <header> 
+        <img src="img/furrever-logo.png" alt="Logo" width="250"> 
+        <nav> 
+<ul> 
+<li><a href="#">Inicio</a></li> 
+<li><a href="#">Conócenos</a></li> 
+<li><a href="#">Adopta</a></li> 
+<li><a href="#">Cómo adoptar</a></li> 
+<li><a href="#">Apoya</a></li> 
 
-<body>
-</body>
-</html>
+</ul> 
+</nav> 
+</header> 
+<main> 
+<section class="hero"> 
+<h1>¿Cómo Adoptar?</h1> 
+<p>Proceso y requisitos de adopción</p> 
+</section> 
+<section> 
+<h2>Proceso de adopción</h2> 
+<article> 
+<header> 
+<h3>¡Adoptar es más fácil de lo que imaginas!</h3> 
+<time datetime="2026-12-01"> 
+Darle una segunda oportunidad a un perrito es el inicio de una gran amistad. Sigue estos sencillos pasos para encontrar a tu nuevo compañero. 
+</time> 
+</header> 
+<ol>
+    <li>
+      <h3>Encuentra a tu compañero</h3>
+      <p>Explora nuestra página y conoce a los perritos disponibles. Elige al que más conecte contigo.</p>
+    </li>
+    <li>
+      <h3>Llena tu solicitud</h3>
+      <p>Completa el formulario de adopción con tus datos y responde algunas preguntas sobre tu estilo de vida y tu hogar.</p>
+    </li>
+    <li>
+      <h3>Conoce y convive</h3>
+      <p>Nos pondremos en contacto contigo para conocerte mejor y organizar un encuentro con tu futuro compañero.</p>
+    </li>
+    <li>
+      <h3>¡Prepárate para recibirlo!</h3>
+      <p>Si tu solicitud es aprobada, coordinaremos la entrega y te daremos algunas recomendaciones para su adaptación.</p>
+    </li>
+  </ol>
+<section id="requisitos">
+  <h2>Requisitos para adoptar</h2>
+  <p>Queremos asegurarnos de que cada perrito llegue a un hogar donde reciba todo el amor y cuidado que merece.</p>
+  <p><strong>Antes de adoptar, asegúrate de cumplir con lo siguiente:</strong></p>
+
+  <ul>
+    <li>Ser mayor de edad.</li>
+    <li>Presentar una identificación oficial vigente.</li>
+    <li>Contar con un espacio seguro y adecuado para el perrito.</li>
+    <li>Tener tiempo para brindarle atención, paseos y cuidados.</li>
+    <li>Contar con los recursos económicos para cubrir su alimentación, vacunas y atención veterinaria.</li>
+    <li>Todos los integrantes del hogar deben estar de acuerdo con la adopción.</li>
+    <li>Comprometerte a cuidarlo durante toda su vida.</li>
+  </ul>
+</section>
+	
+<section id="preguntas-frecuentes">
+  <div>
+    <h2>Preguntas frecuentes</h2>
+   
+    <img src="img/cute-little-dog-impersonating-business-person.jpg" alt="Descripción de la imagen" width="250">
+	  
+  </div>
+
+  <div>
+    <details>
+		
+		
+      <summary>¿Tiene algún costo adoptar?</summary>
+      <p>La adopción puede incluir una cuota de recuperación destinada a cubrir parte de los gastos veterinarios y cuidados del perrito.</p>
+    </details>
+
+    <details>
+      <summary>¿Puedo adoptar si ya tengo otras mascotas?</summary>
+      <p>¡Claro! Se debe evaluar que exista una buena convivencia entre los animales.</p>
+    </details>
+
+    <details>
+      <summary>¿Qué pasa si el perrito no se adapta a mi hogar?</summary>
+      <p>Puedes comunicarte con nosotros para recibir orientación y buscar la mejor solución para su bienestar.</p>
+    </details>
+
+    <details>
+      <summary>¿Puedo adoptar un cachorro si vivo en departamento?</summary>
+      <p>Sí, siempre que puedas ofrecerle el espacio, ejercicio y atención que necesita.</p>
+    </details>
+  </div>
+<section id="formulario-preadopcion">
+  <h2>Formulario de Pre-Adopción</h2>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>Información personal</legend>
+
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="edad">Edad</label>
+      <input type="number" id="edad" name="edad" min="18" required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" name="correo" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Información de domicilio</legend>
+
+      <label for="direccion">Dirección (calle y número)</label>
+      <input type="text" id="direccion" name="direccion" required>
+
+      <label for="colonia">Colonia</label>
+      <input type="text" id="colonia" name="colonia" required>
+
+      <label for="ciudad">Ciudad</label>
+      <input type="text" id="ciudad" name="ciudad" required>
+
+      <label for="cp">Código postal</label>
+      <input type="text" id="cp" name="cp" inputmode="numeric" maxlength="5">
+    </fieldset>
+
+    <fieldset>
+      <legend>Estilo de vida</legend>
+
+      <label for="ocupacion">Ocupación</label>
+      <input type="text" id="ocupacion" name="ocupacion">
+
+      <label for="tiempo-casa">¿Cuántas horas al día pasa el perrito solo?</label>
+      <input type="number" id="tiempo-casa" name="tiempo_casa" min="0" max="24">
+
+      <label for="integrantes">¿Cuántas personas viven en tu hogar?</label>
+      <input type="number" id="integrantes" name="integrantes" min="1">
+
+      <label for="experiencia">¿Has tenido perros antes? Cuéntanos tu experiencia</label>
+                             
+	  <textarea id="experiencia" name="experiencia" rows="3"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Sobre su entorno</legend>
+
+      <label for="vivienda">Tipo de vivienda</label>
+      <select id="vivienda" name="vivienda">
+        <option value="">Selecciona una opción</option>
+        <option value="casa">Casa</option>
+        <option value="departamento">Departamento</option>
+        <option value="otro">Otro</option>
+      </select>
+
+      <label for="espacio">¿Con qué espacio cuenta el perrito? (patio, terraza, etc.)</label>
+      <input type="text" id="espacio" name="espacio">
+
+      <label for="otras-mascotas">¿Tienes otras mascotas?</label>
+      <input type="text" id="otras-mascotas" name="otras_mascotas" placeholder="Cuántas y de qué tipo">
+
+      <p>
+        <input type="checkbox" id="acuerdo" name="acuerdo" required>
+        <label for="acuerdo">Todos los integrantes de mi hogar están de acuerdo con la adopción.</label>
+      </p>
+    </fieldset>
+
+    <button type="submit">Enviar solicitud</button>
+
+  </form>
